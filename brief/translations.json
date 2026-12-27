@@ -1,0 +1,289 @@
+{
+  "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs": {
+    "ru": "Утечка в Nexi затронула около 42 000 операций по картам. Раскрыты и некоторые коды CVV",
+    "es": "Una filtración en Nexi expone datos de unas 42.000 operaciones con tarjeta y algunos CVV",
+    "fr": "Nexi signale une fuite de données sur près de 42 000 paiements par carte, dont certains codes CVV",
+    "de": "Datenleck bei Nexi betrifft rund 42.000 Kartenzahlungen und einzelne Prüfcodes",
+    "pt": "Vazamento na Nexi expõe dados de cerca de 42 mil pagamentos com cartão e alguns códigos CVV"
+  },
+  "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data": {
+    "ru": "Скиммер на базе WebRTC мог похитить данные карт более 32 000 клиентов Supré",
+    "es": "Un skimmer WebRTC pudo robar datos de tarjetas de más de 32.000 clientes de Supré",
+    "fr": "Un skimmer WebRTC aurait dérobé les données bancaires de plus de 32 000 clients de Supré",
+    "de": "WebRTC-Skimmer könnte Kartendaten von über 32.000 Supré-Kunden gestohlen haben",
+    "pt": "Um skimmer via WebRTC pode ter roubado dados de cartões de mais de 32 mil clientes da Supré"
+  },
+  "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux": {
+    "ru": "Google нашла в Anacron бэкдор годичной давности. Затронуты Debian, Ubuntu и Kali Linux",
+    "es": "Google detecta una puerta trasera de hace un año en Anacron en Debian, Ubuntu y Kali Linux",
+    "fr": "Google découvre une porte dérobée vieille d’un an dans Anacron sur Debian, Ubuntu et Kali Linux",
+    "de": "Google findet ein Jahr alte Anacron-Hintertür in Debian, Ubuntu und Kali Linux",
+    "pt": "Google descobre backdoor de um ano no Anacron que afeta Debian, Ubuntu e Kali Linux"
+  },
+  "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw": {
+    "ru": "Квантовые исследования RSA, атаки на энергокомпании Польши и уязвимость SMB в Windows без исправления",
+    "es": "Investigación cuántica sobre RSA, ataques al sector energético polaco y fallo sin parche en Windows SMB",
+    "fr": "RSA et calcul quantique, piratages dans l’énergie en Pologne et faille SMB sans correctif sous Windows",
+    "de": "Quantenforschung zu RSA, Angriffe auf Polens Energiebranche und offene SMB-Lücke in Windows",
+    "pt": "Pesquisa quântica sobre RSA, ataques ao setor elétrico polonês e falha sem correção no SMB do Windows"
+  },
+  "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks": {
+    "ru": "Для атак на PaperCut NG и MF применили ИИ и уязвимость нулевого дня",
+    "es": "Ataques de día cero con ayuda de IA contra servidores PaperCut NG y MF",
+    "fr": "Des attaques zero-day assistées par IA visent les serveurs PaperCut NG et MF",
+    "de": "KI-gestützte Zero-Day-Angriffe auf Server mit PaperCut NG und MF",
+    "pt": "Ataques de dia zero com ajuda de IA atingem servidores PaperCut NG e MF"
+  },
+  "A fix for a WordPress plugin": {
+    "ru": "Обновление плагина WordPress",
+    "es": "Corrección para un plugin de WordPress",
+    "fr": "Correctif pour une extension WordPress",
+    "de": "Update für ein WordPress-Plugin",
+    "pt": "Correção para um plugin do WordPress"
+  },
+  "WC Vendors Marketplace, a WordPress plugin, has a reflected cross-site scripting flaw in versions before 2.7.4.2.": {
+    "ru": "В плагине WC Vendors Marketplace для WordPress до версии 2.7.4.2 есть уязвимость типа «отражённый XSS».",
+    "es": "El plugin WC Vendors Marketplace para WordPress presenta una vulnerabilidad XSS reflejada en versiones anteriores a la 2.7.4.2.",
+    "fr": "Les versions de l’extension WordPress WC Vendors Marketplace antérieures à la 2.7.4.2 présentent une faille XSS réfléchie.",
+    "de": "Das WordPress-Plugin WC Vendors Marketplace ist vor Version 2.7.4.2 für reflektiertes Cross-Site-Scripting anfällig.",
+    "pt": "O plugin WC Vendors Marketplace para WordPress tem uma falha de XSS refletido nas versões anteriores à 2.7.4.2."
+  },
+  "Update the WordPress WC Vendors Marketplace plugin to the latest available version (at least 2.7.4.2).": {
+    "ru": "Обновите WC Vendors Marketplace до последней версии, как минимум до 2.7.4.2.",
+    "es": "Actualice WC Vendors Marketplace a la última versión disponible, como mínimo la 2.7.4.2.",
+    "fr": "Installez la dernière version de WC Vendors Marketplace, au minimum la 2.7.4.2.",
+    "de": "Aktualisieren Sie WC Vendors Marketplace auf die neueste Version, mindestens 2.7.4.2.",
+    "pt": "Atualize o WC Vendors Marketplace para a versão mais recente, no mínimo a 2.7.4.2."
+  },
+  "A risk in web imports": {
+    "ru": "Риск при импорте по ссылке",
+    "es": "Riesgo al importar desde la web",
+    "fr": "Risque lié à l’importation web",
+    "de": "Risiko beim Webimport",
+    "pt": "Risco na importação pela web"
+  },
+  "Glance checks the address of a web download when you request an import. By the time the worker fetches the file, the hostname can point somewhere else. This affects installations that allow web downloads.": {
+    "ru": "Glance проверяет адрес файла в момент запроса на импорт. К началу загрузки имя хоста может указывать на другой адрес. Проблема затрагивает системы с разрешённой загрузкой из сети.",
+    "es": "Glance comprueba la dirección al solicitar una importación web. Cuando el proceso descarga el archivo, el nombre de host ya puede apuntar a otro destino. Afecta a instalaciones con descargas web habilitadas.",
+    "fr": "Glance vérifie l’adresse au moment de la demande d’importation. Au téléchargement du fichier, le nom d’hôte peut déjà pointer ailleurs. Seules les installations autorisant les téléchargements web sont concernées.",
+    "de": "Glance prüft die Adresse bei der Importanfrage. Bis der Dienst die Datei abruft, kann der Hostname auf ein anderes Ziel verweisen. Betroffen sind Installationen mit aktivierten Webdownloads.",
+    "pt": "O Glance verifica o endereço no pedido de importação. Quando o serviço baixa o arquivo, o nome do host já pode apontar para outro destino. A falha afeta instalações que permitem downloads pela web."
+  },
+  "Check whether Glance allows the web-download import method. Review the advisory for your OpenStack release.": {
+    "ru": "Проверьте, включён ли в Glance метод web-download. Прочитайте бюллетень для вашей версии OpenStack.",
+    "es": "Compruebe si Glance permite el método web-download y consulte el aviso para su versión de OpenStack.",
+    "fr": "Vérifiez si Glance autorise la méthode web-download et consultez l’avis pour votre version d’OpenStack.",
+    "de": "Prüfen Sie, ob Glance web-download erlaubt. Lesen Sie den Hinweis zu Ihrer OpenStack-Version.",
+    "pt": "Verifique se o Glance permite o método web-download e consulte o aviso da sua versão do OpenStack."
+  },
+  "When parsing HTML stalls Node.js": {
+    "ru": "Как разбор HTML блокирует Node.js",
+    "es": "Cuando el análisis de HTML bloquea Node.js",
+    "fr": "Quand l’analyse HTML bloque Node.js",
+    "de": "Wenn HTML-Verarbeitung Node.js blockiert",
+    "pt": "Quando a análise de HTML bloqueia o Node.js"
+  },
+  "Some HTML inputs can make css-select check the same elements over and over. In applications that accept HTML from users, this can stall the Node.js event loop. Versions through 7.0.0 are affected.": {
+    "ru": "При разборе некоторых HTML-документов css-select многократно проверяет одни и те же элементы. Если приложение принимает HTML от пользователей, цикл событий Node.js может зависнуть. Затронуты версии до 7.0.0 включительно.",
+    "es": "Ciertos documentos HTML hacen que css-select revise los mismos elementos una y otra vez. Si la aplicación admite HTML de usuarios, el bucle de eventos de Node.js puede bloquearse. Afecta hasta la versión 7.0.0 incluida.",
+    "fr": "Avec certains documents HTML, css-select vérifie sans cesse les mêmes éléments. Si l’application accepte le HTML des utilisateurs, la boucle d’événements de Node.js peut se bloquer. Les versions jusqu’à la 7.0.0 incluse sont touchées.",
+    "de": "Bei bestimmten HTML-Eingaben prüft css-select dieselben Elemente immer wieder. In Anwendungen, die HTML von Nutzern annehmen, kann dies die Ereignisschleife von Node.js blockieren. Betroffen sind Versionen bis einschließlich 7.0.0.",
+    "pt": "Alguns documentos HTML fazem o css-select verificar os mesmos elementos repetidamente. Em aplicativos que aceitam HTML de usuários, isso pode travar o ciclo de eventos do Node.js. A falha afeta até a versão 7.0.0 inclusive."
+  },
+  "Check your lockfile for css-select, including copies installed by other packages.": {
+    "ru": "Найдите css-select в файле фиксации зависимостей. Проверьте и копии, которые установили другие пакеты.",
+    "es": "Busque css-select en el archivo de bloqueo, incluidas las copias instaladas por otros paquetes.",
+    "fr": "Recherchez css-select dans le fichier de verrouillage, y compris les copies installées par d’autres paquets.",
+    "de": "Suchen Sie in der Lockdatei nach css-select, auch nach Kopien aus anderen Paketen.",
+    "pt": "Procure css-select no arquivo de bloqueio, incluindo cópias instaladas por outros pacotes."
+  },
+  "Which certificates count as trusted?": {
+    "ru": "Каким сертификатам доверяет сервис",
+    "es": "¿Qué certificados se consideran fiables?",
+    "fr": "Quels certificats sont jugés fiables ?",
+    "de": "Welchen Zertifikaten wird vertraut?",
+    "pt": "Quais certificados são confiáveis?"
+  },
+  "Veraison Services could accept signatures from outside its intended trust list. It trusted the system’s public certificate authorities when checking CoRIM signatures during provisioning.": {
+    "ru": "При подготовке системы Veraison Services проверял подписи CoRIM с учётом общедоступных центров сертификации из системного хранилища. Сервис мог принять подпись вне заданного списка доверия.",
+    "es": "Al verificar firmas CoRIM durante el aprovisionamiento, Veraison Services confiaba en las autoridades públicas del sistema y podía aceptar firmas ajenas a su lista de confianza.",
+    "fr": "Lors du provisionnement, Veraison Services utilisait les autorités publiques du système pour vérifier les signatures CoRIM. Le service pouvait ainsi accepter des signatures hors de sa liste de confiance.",
+    "de": "Bei der Bereitstellung vertraute Veraison Services für CoRIM-Signaturen auch den öffentlichen Zertifizierungsstellen des Systems. Dadurch waren Signaturen außerhalb der vorgesehenen Vertrauensliste möglich.",
+    "pt": "Ao verificar assinaturas CoRIM no provisionamento, o Veraison Services confiava nas autoridades certificadoras públicas do sistema. Assim, podia aceitar assinaturas fora da lista de confiança prevista."
+  },
+  "Check the version of Veraison Services that handles provisioning. The fix shipped in 0.0.261000.": {
+    "ru": "Проверьте версию Veraison Services, которая отвечает за подготовку системы. Исправление вышло в 0.0.261000.",
+    "es": "Compruebe la versión de Veraison Services usada en el aprovisionamiento. La corrección llegó en la 0.0.261000.",
+    "fr": "Vérifiez la version de Veraison Services utilisée pour le provisionnement. Le correctif est inclus depuis la version 0.0.261000.",
+    "de": "Prüfen Sie die für die Bereitstellung verwendete Version von Veraison Services. Version 0.0.261000 enthält die Korrektur.",
+    "pt": "Confira a versão do Veraison Services usada no provisionamento. A correção saiu na versão 0.0.261000."
+  },
+  "A server update from Quantum": {
+    "ru": "Обновление CatDV Server",
+    "es": "Quantum actualiza CatDV Server",
+    "fr": "Quantum met à jour CatDV Server",
+    "de": "Quantum aktualisiert CatDV Server",
+    "pt": "A Quantum atualiza o CatDV Server"
+  },
+  "In December, attackers exploited a flaw in CatDV Server that lets signed-in users compromise the privacy and integrity of data. Older installations may still carry the Square Box name.": {
+    "ru": "В декабре злоумышленники воспользовались ошибкой в CatDV Server. Она позволяет вошедшим в систему пользователям нарушать конфиденциальность и целостность данных. В старых версиях может встречаться название Square Box.",
+    "es": "En diciembre se explotó un fallo de CatDV Server que permite a usuarios autenticados comprometer la confidencialidad e integridad de los datos. Las instalaciones antiguas pueden figurar como Square Box.",
+    "fr": "En décembre, des attaquants ont exploité une faille de CatDV Server qui permet aux utilisateurs connectés de compromettre la confidentialité et l’intégrité des données. Les anciennes installations peuvent porter le nom Square Box.",
+    "de": "Im Dezember nutzten Angreifer eine Lücke in CatDV Server aus. Angemeldete Nutzer können die Vertraulichkeit und Integrität von Daten gefährden. Ältere Installationen tragen eventuell noch den Namen Square Box.",
+    "pt": "Em dezembro, invasores exploraram uma falha no CatDV Server que permite a usuários autenticados comprometer a confidencialidade e a integridade dos dados. Instalações antigas podem usar o nome Square Box."
+  },
+  "Upgrade to CatDV Server 10.8.1 or later.": {
+    "ru": "Обновите CatDV Server до версии 10.8.1 или новее.",
+    "es": "Actualice CatDV Server a la versión 10.8.1 o posterior.",
+    "fr": "Installez CatDV Server 10.8.1 ou une version ultérieure.",
+    "de": "Aktualisieren Sie CatDV Server auf Version 10.8.1 oder höher.",
+    "pt": "Atualize o CatDV Server para a versão 10.8.1 ou posterior."
+  },
+  "Commands without a login": {
+    "ru": "Команды без входа в систему",
+    "es": "Comandos sin iniciar sesión",
+    "fr": "Commandes sans connexion",
+    "de": "Befehle ohne Anmeldung",
+    "pt": "Comandos sem autenticação"
+  },
+  "A flaw in Movable Type and PowerCMS lets an attacker issue commands on the server without signing in.": {
+    "ru": "Ошибка в Movable Type и PowerCMS позволяет выполнять команды на сервере без авторизации.",
+    "es": "Un fallo en Movable Type y PowerCMS permite ejecutar comandos en el servidor sin iniciar sesión.",
+    "fr": "Une faille de Movable Type et PowerCMS permet d’exécuter des commandes sur le serveur sans se connecter.",
+    "de": "Eine Lücke in Movable Type und PowerCMS erlaubt es, ohne Anmeldung Befehle auf dem Server auszuführen.",
+    "pt": "Uma falha no Movable Type e no PowerCMS permite executar comandos no servidor sem fazer login."
+  },
+  "Check both Movable Type and PowerCMS installations against the vendor’s list of affected releases.": {
+    "ru": "Проверьте, входят ли ваши версии Movable Type и PowerCMS в список уязвимых версий разработчика.",
+    "es": "Compare sus versiones de Movable Type y PowerCMS con la lista de versiones afectadas del proveedor.",
+    "fr": "Comparez les versions de Movable Type et PowerCMS installées à la liste des versions touchées publiée par l’éditeur.",
+    "de": "Vergleichen Sie die installierten Versionen von Movable Type und PowerCMS mit der Liste des Anbieters.",
+    "pt": "Compare suas versões de Movable Type e PowerCMS com a lista de versões afetadas do fornecedor."
+  },
+  "A flaw in the AI Platform": {
+    "ru": "Уязвимость в AI Platform",
+    "es": "Un fallo en AI Platform",
+    "fr": "Une faille dans AI Platform",
+    "de": "Schwachstelle in AI Platform",
+    "pt": "Uma falha na AI Platform"
+  },
+  "ServiceNow reported limited exploitation of a flaw that let people run code without signing in. The company patched hosted instances and sent updates to partners and customers who run their own servers.": {
+    "ru": "ServiceNow сообщила об отдельных случаях атак через уязвимость, которая позволяла запускать код без входа в систему. Компания обновила облачные сервисы и разослала исправления партнёрам и клиентам с собственными серверами.",
+    "es": "ServiceNow informó de casos aislados de explotación de un fallo que permitía ejecutar código sin iniciar sesión. Aplicó el parche en su nube y envió actualizaciones a socios y clientes con servidores propios.",
+    "fr": "ServiceNow signale quelques cas d’exploitation d’une faille permettant d’exécuter du code sans connexion. L’entreprise a corrigé les instances hébergées et envoyé les mises à jour aux partenaires et clients ayant leurs propres serveurs.",
+    "de": "ServiceNow meldete einzelne Angriffe über eine Lücke, die Codeausführung ohne Anmeldung erlaubte. Der Anbieter aktualisierte die gehosteten Instanzen und schickte Updates an Partner und Kunden mit eigenen Servern.",
+    "pt": "A ServiceNow relatou casos isolados de exploração de uma falha que permitia executar código sem login. A empresa corrigiu as instâncias hospedadas e enviou atualizações a parceiros e clientes com servidores próprios."
+  },
+  "If you host your own instance, confirm that it received the ServiceNow update for your release.": {
+    "ru": "Если вы размещаете ServiceNow на своём сервере, проверьте, установлено ли обновление для вашей версии.",
+    "es": "Si usa su propio servidor, compruebe que recibió la actualización de ServiceNow para su versión.",
+    "fr": "Si vous hébergez votre instance, vérifiez qu’elle a reçu la mise à jour ServiceNow correspondant à votre version.",
+    "de": "Prüfen Sie bei einer eigenen Installation, ob das passende ServiceNow-Update eingespielt wurde.",
+    "pt": "Se você hospeda sua instância, confira se recebeu a atualização da ServiceNow para a sua versão."
+  },
+  "A flaw in device backups": {
+    "ru": "Ошибка при резервном копировании",
+    "es": "Error en las copias de seguridad",
+    "fr": "Une faille dans les sauvegardes",
+    "de": "Fehler bei der Datensicherung",
+    "pt": "Falha nas cópias de segurança"
+  },
+  "A flaw in the way backups handle SQLite databases could allow code to run. Apple received a report that attackers may have used it against specific people running iOS versions before 27.3.": {
+    "ru": "Ошибка при обработке баз SQLite в резервных копиях могла привести к запуску кода. По данным Apple, злоумышленники могли использовать её для точечных атак на пользователей iOS до версии 27.3.",
+    "es": "Un fallo al procesar bases SQLite en las copias de seguridad podría permitir ejecutar código. Apple recibió un informe sobre posibles ataques dirigidos a usuarios de versiones de iOS anteriores a la 27.3.",
+    "fr": "Une erreur de traitement des bases SQLite dans les sauvegardes pourrait permettre l’exécution de code. Apple a reçu un signalement d’attaques ciblées possibles contre des utilisateurs de versions antérieures à iOS 27.3.",
+    "de": "Ein Fehler bei der Verarbeitung von SQLite-Datenbanken in Backups könnte Codeausführung ermöglichen. Apple erhielt einen Hinweis auf mögliche gezielte Angriffe gegen einzelne Nutzer von iOS vor Version 27.3.",
+    "pt": "Uma falha no processamento de bancos SQLite nos backups pode permitir a execução de código. A Apple recebeu um relato de possíveis ataques direcionados a usuários de versões anteriores ao iOS 27.3."
+  },
+  "Check the software version on each iPhone and iPad. Apple lists 27.3.1 as the release that fixed this issue.": {
+    "ru": "Проверьте версию системы на каждом iPhone и iPad. По данным Apple, исправление вышло в версии 27.3.1.",
+    "es": "Compruebe la versión del sistema en cada iPhone y iPad. Según Apple, el fallo se corrigió en la versión 27.3.1.",
+    "fr": "Vérifiez la version du système sur chaque iPhone et iPad. Selon Apple, la version 27.3.1 corrige la faille.",
+    "de": "Prüfen Sie die Systemversion auf jedem iPhone und iPad. Laut Apple wurde die Lücke in Version 27.3.1 geschlossen.",
+    "pt": "Confira a versão do sistema em cada iPhone e iPad. Segundo a Apple, a falha foi corrigida na versão 27.3.1."
+  },
+  "A key built into the gateway": {
+    "ru": "Встроенный ключ в API-шлюзе",
+    "es": "Una clave integrada en la pasarela",
+    "fr": "Une clé intégrée à la passerelle",
+    "de": "Ein fest eingebauter Schlüssel",
+    "pt": "Uma chave embutida no gateway"
+  },
+  "PruvaSoft’s Apinizer API GW uses a hard-coded key that can undermine authentication. The issue affects releases before 2027.01.02.": {
+    "ru": "В Apinizer API GW компания PruvaSoft встроила ключ прямо в код. Это может позволить обойти проверку подлинности. Уязвимы версии до 2027.01.02.",
+    "es": "Apinizer API GW de PruvaSoft usa una clave fija que puede comprometer la autenticación. Afecta a versiones anteriores a la 2027.01.02.",
+    "fr": "Apinizer API GW de PruvaSoft utilise une clé codée en dur qui peut compromettre l’authentification. Les versions antérieures à 2027.01.02 sont concernées.",
+    "de": "Ein fest hinterlegter Schlüssel in Apinizer API GW von PruvaSoft kann die Authentifizierung beeinträchtigen. Betroffen sind Versionen vor 2027.01.02.",
+    "pt": "O Apinizer API GW da PruvaSoft usa uma chave fixa que pode comprometer a autenticação. A falha afeta versões anteriores à 2027.01.02."
+  },
+  "Check the release number on each gateway against the version listed in the PruvaSoft advisory.": {
+    "ru": "Сверьте версии всех шлюзов с бюллетенем PruvaSoft.",
+    "es": "Compare la versión de cada pasarela con la indicada por PruvaSoft.",
+    "fr": "Comparez la version de chaque passerelle à celle du bulletin de PruvaSoft.",
+    "de": "Gleichen Sie die Version jedes Gateways mit dem Sicherheitshinweis von PruvaSoft ab.",
+    "pt": "Confira a versão de cada gateway no boletim de segurança da PruvaSoft."
+  },
+  "Access checks for user profiles": {
+    "ru": "Доступ к профилям пользователей",
+    "es": "Permisos de acceso a los perfiles",
+    "fr": "Droits d’accès aux profils",
+    "de": "Zugriff auf Nutzerprofile",
+    "pt": "Acesso aos perfis de usuário"
+  },
+  "In ThinkCMF through version 8.0.1, the REST API for user profiles can make incorrect authorization decisions. The affected component is cmf-api.": {
+    "ru": "В ThinkCMF до версии 8.0.1 включительно компонент cmf-api может неверно проверять права доступа к профилям пользователей через REST API.",
+    "es": "En ThinkCMF hasta la versión 8.0.1 incluida, la API REST de perfiles puede verificar los permisos de forma incorrecta. El componente afectado es cmf-api.",
+    "fr": "Dans ThinkCMF jusqu’à la version 8.0.1 incluse, l’API REST des profils peut mal vérifier les autorisations. Le composant concerné est cmf-api.",
+    "de": "In ThinkCMF bis einschließlich Version 8.0.1 kann die REST-API für Benutzerprofile Zugriffsrechte falsch prüfen. Betroffen ist die Komponente cmf-api.",
+    "pt": "No ThinkCMF até a versão 8.0.1 inclusive, a API REST de perfis pode verificar permissões incorretamente. A falha está no componente cmf-api."
+  },
+  "Check the installed version of ThinkCMF and review the project’s security notices for cmf-api.": {
+    "ru": "Уточните версию ThinkCMF и проверьте, какие обновления для cmf-api рекомендуют разработчики.",
+    "es": "Compruebe la versión instalada de ThinkCMF y los avisos de seguridad sobre cmf-api.",
+    "fr": "Vérifiez la version de ThinkCMF et les avis de sécurité du projet concernant cmf-api.",
+    "de": "Prüfen Sie die installierte ThinkCMF-Version und die Sicherheitshinweise des Projekts zu cmf-api.",
+    "pt": "Confira a versão instalada do ThinkCMF e os avisos de segurança do projeto sobre cmf-api."
+  },
+  "A missing permission check": {
+    "ru": "Ошибка в проверке прав",
+    "es": "Un permiso sin verificar",
+    "fr": "Une autorisation non vérifiée",
+    "de": "Fehlende Rechteprüfung",
+    "pt": "Falha na verificação de permissões"
+  },
+  "The WP Travel plugin for WordPress is missing an authorization check. Access restrictions may fail in releases before 12.2.3.": {
+    "ru": "В плагине WP Travel для WordPress отсутствует одна из проверок прав. В версиях до 12.2.3 из-за этого могут не сработать ограничения доступа.",
+    "es": "Falta una comprobación de permisos en el plugin WP Travel de WordPress. Las restricciones de acceso pueden fallar en versiones anteriores a la 12.2.3.",
+    "fr": "Une vérification des droits manque dans l’extension WordPress WP Travel. Les restrictions d’accès peuvent échouer avant la version 12.2.3.",
+    "de": "Im WordPress-Plugin WP Travel fehlt eine Berechtigungsprüfung. Vor Version 12.2.3 können Zugriffsbeschränkungen versagen.",
+    "pt": "Falta uma verificação de permissão no plugin WP Travel para WordPress. As restrições de acesso podem falhar em versões anteriores à 12.2.3."
+  },
+  "Update the WordPress WP Travel plugin to the latest available version (at least 12.2.3).": {
+    "ru": "Установите последнюю версию WP Travel. Минимальная версия с исправлением — 12.2.3.",
+    "es": "Actualice WP Travel a la última versión disponible, como mínimo la 12.2.3.",
+    "fr": "Installez la dernière version de WP Travel, au minimum la 12.2.3.",
+    "de": "Aktualisieren Sie WP Travel auf die neueste Version, mindestens 12.2.3.",
+    "pt": "Atualize o WP Travel para a versão mais recente, no mínimo a 12.2.3."
+  },
+  "When log processing stops": {
+    "ru": "Сбой при разборе журналов",
+    "es": "Cuando se detiene el análisis de registros",
+    "fr": "Interruption de l’analyse des journaux",
+    "de": "Wenn die Logverarbeitung stoppt",
+    "pt": "Falha no processamento de logs"
+  },
+  "A malformed log message can interrupt processing in go-parsesyslog. The issue affects versions from 0.3.0 up to, but excluding, 0.3.2.": {
+    "ru": "Запись в журнале с неверным форматом может прервать обработку данных в go-parsesyslog. Ошибка затрагивает версии начиная с 0.3.0 и вплоть до выхода 0.3.2.",
+    "es": "Un mensaje de registro mal formado puede detener el procesamiento en go-parsesyslog. Afecta a las versiones desde la 0.3.0 hasta la 0.3.2, sin incluir esta última.",
+    "fr": "Un message de journal mal formé peut interrompre le traitement dans go-parsesyslog. Les versions à partir de 0.3.0 et antérieures à 0.3.2 sont concernées.",
+    "de": "Eine fehlerhafte Lognachricht kann die Verarbeitung in go-parsesyslog stoppen. Betroffen sind Versionen ab 0.3.0 bis vor 0.3.2.",
+    "pt": "Uma mensagem de log malformada pode interromper o processamento no go-parsesyslog. A falha afeta versões a partir da 0.3.0 e anteriores à 0.3.2."
+  },
+  "Check which version your log collection services use. The affected range ends before 0.3.2.": {
+    "ru": "Проверьте, какую версию библиотеки используют службы сбора журналов. Версия 0.3.2 уже не входит в число уязвимых.",
+    "es": "Compruebe la versión usada para recopilar registros. La versión 0.3.2 queda fuera del intervalo afectado.",
+    "fr": "Vérifiez la version utilisée par les services de collecte des journaux. La version 0.3.2 est hors de la plage concernée.",
+    "de": "Prüfen Sie die Version Ihrer Protokolldienste. Version 0.3.2 liegt außerhalb des betroffenen Bereichs.",
+    "pt": "Confira a versão nos serviços de coleta de logs. A versão 0.3.2 já está fora do intervalo afetado."
+  }
+}

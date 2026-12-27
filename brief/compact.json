@@ -1,0 +1,106 @@
+{
+  "PruvaSoft’s Apinizer API GW uses a hard-coded key that can undermine authentication. The issue affects releases before 2027.01.02.\nCheck the release number on each gateway against the version listed in the PruvaSoft advisory.": {
+    "en": "A built-in key puts authentication at risk. Check gateways running versions before 2027.01.02.",
+    "ru": "В шлюзах до версии 2027.01.02 встроенный ключ снижает надёжность аутентификации.",
+    "es": "Una clave fija pone en riesgo la autenticación. Revise las versiones anteriores a 2027.01.02.",
+    "fr": "Une clé intégrée fragilise l’authentification. Vérifiez les versions antérieures à 2027.01.02.",
+    "de": "Ein fester Schlüssel gefährdet die Anmeldung. Prüfen Sie Gateways mit Versionen vor 2027.01.02.",
+    "pt": "Uma chave fixa compromete a autenticação. Verifique os gateways com versões anteriores a 2027.01.02."
+  },
+  "In ThinkCMF through version 8.0.1, the REST API for user profiles can make incorrect authorization decisions. The affected component is cmf-api.\nCheck the installed version of ThinkCMF and review the project’s security notices for cmf-api.": {
+    "en": "Through 8.0.1, the profile API may grant incorrect permissions. Check the cmf-api security notices.",
+    "ru": "В версиях до 8.0.1 включительно API профилей может неверно проверять права. Проверьте сообщения cmf-api.",
+    "es": "Hasta la versión 8.0.1 incluida, la API de perfiles puede validar mal los permisos. Revise los avisos de cmf-api.",
+    "fr": "Jusqu’à la version 8.0.1 incluse, l’API des profils peut mal vérifier les droits. Consultez les avis de cmf-api.",
+    "de": "Bis einschließlich 8.0.1 kann die Profil-API Rechte falsch prüfen. Beachten Sie die Hinweise zu cmf-api.",
+    "pt": "Até a versão 8.0.1 inclusive, a API de perfis pode validar permissões incorretamente. Consulte os avisos do cmf-api."
+  },
+  "The WP Travel plugin for WordPress is missing an authorization check. Access restrictions may fail in releases before 12.2.3.\nUpdate the WordPress WP Travel plugin to the latest available version (at least 12.2.3).": {
+    "en": "The WordPress plugin misses a permission check. Update WP Travel to 12.2.3 or later.",
+    "ru": "В плагине WordPress пропущена проверка прав. Обновите WP Travel до версии 12.2.3 или новее.",
+    "es": "Falta una comprobación de permisos en el plugin de WordPress. Actualice WP Travel a la versión 12.2.3 o posterior.",
+    "fr": "L’extension WordPress omet un contrôle des droits. Installez WP Travel 12.2.3 ou une version ultérieure.",
+    "de": "Im WordPress-Plugin fehlt eine Rechteprüfung. Aktualisieren Sie WP Travel auf Version 12.2.3 oder höher.",
+    "pt": "Falta uma verificação de permissões no plugin do WordPress. Atualize o WP Travel para 12.2.3 ou posterior."
+  },
+  "A malformed log message can interrupt processing in go-parsesyslog. The issue affects versions from 0.3.0 up to, but excluding, 0.3.2.\nCheck which version your log collection services use. The affected range ends before 0.3.2.": {
+    "en": "A malformed message can stop log processing. Check for versions from 0.3.0 up to but excluding 0.3.2.",
+    "ru": "Ошибка в записи может прервать разбор журнала. Уязвимость появилась в 0.3.0 и устранена в 0.3.2.",
+    "es": "Un mensaje mal formado puede detener el análisis de registros. Revise las versiones desde 0.3.0 hasta 0.3.2, sin incluir esta última.",
+    "fr": "Un message mal formé peut bloquer l’analyse des journaux. Vérifiez les versions de 0.3.0 incluse à 0.3.2 exclue.",
+    "de": "Fehlerhafte Meldungen können die Logverarbeitung stoppen. Prüfen Sie Versionen ab 0.3.0 bis vor 0.3.2.",
+    "pt": "Uma mensagem inválida pode parar a leitura dos logs. Verifique as versões a partir de 0.3.0 e anteriores a 0.3.2."
+  },
+  "In December, attackers exploited a flaw in CatDV Server that lets signed-in users compromise the privacy and integrity of data. Older installations may still carry the Square Box name.\nUpgrade to CatDV Server 10.8.1 or later.": {
+    "en": "Signed-in users could access or change protected data. Update CatDV Server to 10.8.1 or later.",
+    "ru": "После входа можно было читать и менять чужие данные. Обновите CatDV Server до 10.8.1 или новее.",
+    "es": "Usuarios con sesión iniciada podían leer o modificar datos protegidos. Actualice CatDV Server a la versión 10.8.1 o posterior.",
+    "fr": "Les utilisateurs connectés pouvaient lire ou modifier des données protégées. Installez CatDV Server 10.8.1 ou plus récent.",
+    "de": "Angemeldete Nutzer konnten geschützte Daten lesen oder ändern. Aktualisieren Sie CatDV Server auf 10.8.1 oder höher.",
+    "pt": "Usuários autenticados podiam ler ou alterar dados protegidos. Atualize o CatDV Server para 10.8.1 ou posterior."
+  },
+  "A flaw in Movable Type and PowerCMS lets an attacker issue commands on the server without signing in.\nCheck both Movable Type and PowerCMS installations against the vendor’s list of affected releases.": {
+    "en": "Commands can run on the server without a login. Check Movable Type and PowerCMS against the vendor’s affected versions.",
+    "ru": "На сервере можно было выполнять команды без входа в систему. Проверьте версии Movable Type и PowerCMS.",
+    "es": "Es posible ejecutar comandos sin iniciar sesión. Compare las versiones de Movable Type y PowerCMS con la lista del proveedor.",
+    "fr": "Des commandes peuvent s’exécuter sans connexion. Comparez les versions de Movable Type et PowerCMS à la liste de l’éditeur.",
+    "de": "Serverbefehle sind ohne Anmeldung möglich. Prüfen Sie Movable Type und PowerCMS anhand der Herstellerliste.",
+    "pt": "Comandos podem ser executados sem login. Confira as versões do Movable Type e do PowerCMS na lista do fornecedor."
+  },
+  "ServiceNow reported limited exploitation of a flaw that let people run code without signing in. The company patched hosted instances and sent updates to partners and customers who run their own servers.\nIf you host your own instance, confirm that it received the ServiceNow update for your release.": {
+    "en": "ServiceNow patched its cloud after reports of code execution without a login. Check the patch on self-hosted servers.",
+    "ru": "ServiceNow закрыла в облаке брешь, позволявшую запускать код без входа. Проверьте свои серверы.",
+    "es": "ServiceNow corrigió en su nube un fallo que permitía ejecutar código sin iniciar sesión. Revise el parche en servidores propios.",
+    "fr": "ServiceNow a corrigé dans son cloud une faille d’exécution de code sans connexion. Vérifiez le correctif sur vos serveurs.",
+    "de": "ServiceNow schloss in der Cloud eine Lücke, die Codeausführung ohne Anmeldung erlaubte. Prüfen Sie den Patch auf eigenen Servern.",
+    "pt": "A ServiceNow corrigiu na nuvem uma falha que permitia executar código sem login. Confira a correção nos servidores próprios."
+  },
+  "A flaw in the way backups handle SQLite databases could allow code to run. Apple received a report that attackers may have used it against specific people running iOS versions before 27.3.\nCheck the software version on each iPhone and iPad. Apple lists 27.3.1 as the release that fixed this issue.": {
+    "en": "A SQLite backup flaw could allow code execution. Check iPhones and iPads for Apple’s fix in 27.3.1.",
+    "ru": "Ошибка при копировании баз SQLite допускала запуск кода. Исправление для iPhone и iPad вышло в 27.3.1.",
+    "es": "Un fallo en las copias de SQLite podría permitir ejecutar código. Compruebe que los iPhone y iPad tengan la corrección de la versión 27.3.1.",
+    "fr": "Une faille des sauvegardes SQLite pourrait permettre l’exécution de code. Vérifiez le correctif de la version 27.3.1 sur iPhone et iPad.",
+    "de": "Ein Fehler bei SQLite-Backups könnte Codeausführung erlauben. Prüfen Sie auf iPhones und iPads die Korrektur aus Version 27.3.1.",
+    "pt": "Uma falha nos backups do SQLite pode permitir executar código. Confira a correção da versão 27.3.1 nos iPhones e iPads."
+  },
+  "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs": {
+    "en": "Nexi breach affects about 42,000 card payments",
+    "ru": "Утечка в Nexi затронула около 42 000 платежей по картам",
+    "es": "La filtración en Nexi afecta a unos 42.000 pagos",
+    "fr": "Fuite chez Nexi sur près de 42 000 paiements",
+    "de": "Datenleck bei Nexi betrifft rund 42.000 Zahlungen",
+    "pt": "Vazamento na Nexi afeta cerca de 42 mil pagamentos"
+  },
+  "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data": {
+    "en": "Supré card theft may affect over 32,000 customers",
+    "ru": "У Supré могли похитить данные карт более 32 000 клиентов",
+    "es": "Posible robo de datos de tarjetas de más de 32.000 clientes de Supré",
+    "fr": "Vol possible de données bancaires de plus de 32 000 clients de Supré",
+    "de": "Kartendaten von über 32.000 Supré-Kunden in Gefahr",
+    "pt": "Possível roubo de dados de cartões de mais de 32 mil clientes da Supré"
+  },
+  "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux": {
+    "en": "Google finds a year-old backdoor in Anacron",
+    "ru": "Google нашла в Anacron бэкдор годичной давности",
+    "es": "Google halla una puerta trasera de hace un año en Anacron",
+    "fr": "Google découvre une porte dérobée vieille d’un an dans Anacron",
+    "de": "Google findet ein Jahr alte Hintertür in Anacron",
+    "pt": "Google descobre um backdoor de um ano no Anacron"
+  },
+  "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw": {
+    "en": "RSA research, Polish energy firms and a Windows SMB flaw",
+    "ru": "Исследования RSA, атаки на энергетику Польши и уязвимость SMB",
+    "es": "RSA, ataques al sector energético polaco y fallo en Windows SMB",
+    "fr": "RSA, attaques dans l’énergie en Pologne et faille SMB de Windows",
+    "de": "RSA, Angriffe auf Polens Energiefirmen und Lücke in Windows SMB",
+    "pt": "RSA, ataques ao setor elétrico polonês e falha no SMB do Windows"
+  },
+  "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks": {
+    "en": "AI-assisted zero-day attacks hit PaperCut NG and MF",
+    "ru": "Атаки на PaperCut NG и MF с применением ИИ и уязвимости нулевого дня",
+    "es": "Ataques de día cero con IA contra PaperCut NG y MF",
+    "fr": "Attaques zero-day assistées par IA contre PaperCut NG et MF",
+    "de": "KI-gestützte Zero-Day-Angriffe auf PaperCut NG und MF",
+    "pt": "Ataques de dia zero com IA atingem PaperCut NG e MF"
+  }
+}

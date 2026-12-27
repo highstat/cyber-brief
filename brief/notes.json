@@ -1,0 +1,83 @@
+{
+  "CVE-2026-125615": {
+    "check": "Check both Movable Type and PowerCMS installations against the vendor’s list of affected releases.",
+    "heading": "Movable Type",
+    "source_sha256": "f7e797cb83d7b3b07a84a7aa5053118bd2a468461bb337a8eb0f604e7d64dc63",
+    "subtitle": "Commands without a login",
+    "text": "A flaw in Movable Type and PowerCMS lets an attacker issue commands on the server without signing in."
+  },
+  "CVE-2026-138442": {
+    "check": "If you host your own instance, confirm that it received the ServiceNow update for your release.",
+    "heading": "ServiceNow",
+    "source_sha256": "b25bff4f4cd5ed0bec98d751b8f2bb5c2c8cd37ca0f81d42469588dcd829a776",
+    "subtitle": "A flaw in the AI Platform",
+    "text": "ServiceNow reported limited exploitation of a flaw that let people run code without signing in. The company patched hosted instances and sent updates to partners and customers who run their own servers."
+  },
+  "CVE-2026-145459": {
+    "check": "Check the software version on each iPhone and iPad. Apple lists 27.3.1 as the release that fixed this issue.",
+    "heading": "iOS and iPadOS",
+    "source_sha256": "ddbdf35abf0db7e4e768793b267180fd222b29e444f123b83fc76437cac1e743",
+    "subtitle": "A flaw in device backups",
+    "text": "A flaw in the way backups handle SQLite databases could allow code to run. Apple received a report that attackers may have used it against specific people running iOS versions before 27.3."
+  },
+  "CVE-2026-152004": {
+    "check": "Check the version of Veraison Services that handles provisioning. The fix shipped in 0.0.261000.",
+    "heading": "Veraison Services",
+    "source_sha256": "0ed37a42ea8104e5bc84f7e2849a5db055dc357566daa2a9861802a25c42a7eb",
+    "subtitle": "Which certificates count as trusted?",
+    "text": "Veraison Services could accept signatures from outside its intended trust list. It trusted the system’s public certificate authorities when checking CoRIM signatures during provisioning."
+  },
+  "CVE-2026-156442": {
+    "heading": "CatDV",
+    "source_sha256": "2e7f00799b4caaf3871e4c6af66e5631daa852c91e2fffd6e0a39cf2ec373281",
+    "subtitle": "A server update from Quantum",
+    "text": "In December, attackers exploited a flaw in CatDV Server that lets signed-in users compromise the privacy and integrity of data. Older installations may still carry the Square Box name."
+  },
+  "CVE-2026-156663": {
+    "check": "Check which version your log collection services use. The affected range ends before 0.3.2.",
+    "heading": "go-parsesyslog",
+    "source_sha256": "f1f1167725cfc72149afeb6f26b09f5c6dfd06c39ab3fe4fabf267fc70a34f8e",
+    "subtitle": "When log processing stops",
+    "text": "A malformed log message can interrupt processing in go-parsesyslog. The issue affects versions from 0.3.0 up to, but excluding, 0.3.2."
+  },
+  "CVE-2026-159303": {
+    "heading": "WP Travel",
+    "source_sha256": "6ed6811d9eacd57a0155caacf2ce15f82631e8982b6289d4f368fe501ecd8175",
+    "subtitle": "A missing permission check",
+    "text": "The WP Travel plugin for WordPress is missing an authorization check. Access restrictions may fail in releases before 12.2.3."
+  },
+  "CVE-2026-159307": {
+    "heading": "WC Vendors Marketplace",
+    "source_sha256": "499cfa2b274362c3a31334f9bc2cd78a3d2426ab9fa32b017af52053433d733b",
+    "subtitle": "A fix for a WordPress plugin",
+    "text": "WC Vendors Marketplace, a WordPress plugin, has a reflected cross-site scripting flaw in versions before 2.7.4.2."
+  },
+  "CVE-2026-160075": {
+    "check": "Check the installed version of ThinkCMF and review the project’s security notices for cmf-api.",
+    "heading": "ThinkCMF",
+    "source_sha256": "5795d1206db13e1f348f38bcd19c3e1a835145e3d30101329cb7c28e4124ba3c",
+    "subtitle": "Access checks for user profiles",
+    "text": "In ThinkCMF through version 8.0.1, the REST API for user profiles can make incorrect authorization decisions. The affected component is cmf-api."
+  },
+  "CVE-2026-160132": {
+    "check": "Check your lockfile for css-select, including copies installed by other packages.",
+    "heading": "css-select",
+    "source_sha256": "cf2858507fd8c0676a2ba411e9102f08e8ca22bc4126b9e23f7f1ae02a3a1287",
+    "subtitle": "When parsing HTML stalls Node.js",
+    "text": "Some HTML inputs can make css-select check the same elements over and over. In applications that accept HTML from users, this can stall the Node.js event loop. Versions through 7.0.0 are affected."
+  },
+  "CVE-2026-160191": {
+    "check": "Check the release number on each gateway against the version listed in the PruvaSoft advisory.",
+    "heading": "Apinizer API GW",
+    "source_sha256": "c8ff6e2384373bc93a2b8384d931b77364db1a2b1eddc6af54417641238c7fa1",
+    "subtitle": "A key built into the gateway",
+    "text": "PruvaSoft’s Apinizer API GW uses a hard-coded key that can undermine authentication. The issue affects releases before 2027.01.02."
+  },
+  "CVE-2026-71197": {
+    "check": "Check whether Glance allows the web-download import method. Review the advisory for your OpenStack release.",
+    "heading": "OpenStack Glance",
+    "source_sha256": "e3ce4816b8e7471992ac55fcd8c2084acbc0b4d0ae5c831766a5115c9aed7f50",
+    "subtitle": "A risk in web imports",
+    "text": "Glance checks the address of a web download when you request an import. By the time the worker fetches the file, the hostname can point somewhere else. This affects installations that allow web downloads."
+  }
+}
